@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jaswin B | Data Analyst: Dashboards, SQL, Python and KPI Reporting</title>
-<meta name="description" content="Jaswin B builds dashboards, variance reviews and KPI reports in Excel, Python, SQL and Power BI. Final-year ECE student in Chennai, seeking a Data Analyst role.">
-<meta property="og:title" content="Jaswin B | Data Analyst: Dashboards, SQL, Python and KPI Reporting">
+<title>Jaswin B | Data Validation, MIS Reporting, SQL, Excel and Power BI</title>
+<meta name="description" content="Jaswin B builds validated data pipelines, MIS reports, dashboards and KPI analysis in Excel, SQL, Power BI and Python. Final-year ECE student in Chennai, seeking an operations or data analyst role from January 2027.">
+<meta property="og:title" content="Jaswin B | Data Validation, MIS Reporting, SQL, Excel and Power BI">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23D6FF3F'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%2307080A' font-family='Arial' font-weight='900'>JB</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%233FD9FF'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%2307080A' font-family='Arial' font-weight='900'>JB</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07080A;--card:#0F1114;--ink:#F2F3EE;--mut:#8A9098;--line:#22262C;--lime:#D6FF3F;--vio:#8B5CFF;--d:'Big Shoulders Display','Impact',sans-serif;--b:'Manrope','Segoe UI',sans-serif;--mx:50%;--my:30%}
+:root{--bg:#07080A;--card:#0F1114;--ink:#F2F3EE;--mut:#8A9098;--line:#22262C;--lime:#3FD9FF;--vio:#8B5CFF;--d:'Big Shoulders Display','Impact',sans-serif;--b:'Manrope','Segoe UI',sans-serif;--mx:50%;--my:30%}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--b);overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(480px circle at var(--mx) var(--my),rgba(214,255,63,.09),transparent 60%)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(480px circle at var(--mx) var(--my),rgba(63,217,255,.09),transparent 60%)}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 .w{max-width:1160px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
@@ -31,14 +31,14 @@ nav a:hover,nav a.on{background:var(--lime);color:#07080A}
 @keyframes pl{50%{opacity:.3}}
 .hero h1{font-size:clamp(88px,20vw,270px);font-weight:900;margin:22px 0 14px;letter-spacing:-.01em}
 .hero h1 span{display:inline-block;background:linear-gradient(180deg,#fff 30%,#6b7078);-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
-.hero h1 span:nth-child(2){animation-delay:.08s;background:linear-gradient(180deg,var(--lime),#7aa80a);-webkit-background-clip:text;background-clip:text}
+.hero h1 span:nth-child(2){animation-delay:.08s;background:linear-gradient(180deg,var(--lime),#1a8fb0);-webkit-background-clip:text;background-clip:text}
 @keyframes rise{from{transform:translateY(60%) skewY(6deg);opacity:0}}
 .role{font:700 clamp(22px,3.4vw,40px)/1.1 var(--d);text-transform:uppercase;min-height:1.2em}
 .role b{color:var(--lime)}.role u{display:inline-block;width:.5ch;height:.9em;background:var(--lime);vertical-align:-.1em;margin-left:4px;animation:pl 1s infinite}
 .sub{max-width:36em;color:var(--mut);margin:18px 0 30px;font-size:18px}
 .btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:1.5px solid var(--line);transition:transform .15s,background .2s;will-change:transform}
 .btn.p{background:var(--lime);color:#07080A;border-color:var(--lime)}
-.btn:hover{background:#1a1d22}.btn.p:hover{background:#e6ff7d}
+.btn:hover{background:#1a1d22}.btn.p:hover{background:#8be8ff}
 .row{display:flex;gap:12px;flex-wrap:wrap}
 .hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:var(--mut);font-size:13px;z-index:1}
 .mq{border-block:1px solid var(--line);overflow:hidden;background:#0b0c0f;position:relative;z-index:1}
@@ -59,8 +59,8 @@ h2 em{font-style:normal;color:var(--lime)}
 .chip:hover{border-color:var(--lime)}.chip[aria-pressed=true]{background:var(--lime);color:#07080A;border-color:var(--lime)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;perspective:1200px}
 .card{position:relative;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;color:inherit;cursor:pointer;font:inherit;overflow:hidden;transition:transform .15s,border-color .2s,opacity .3s;transform-style:preserve-3d;display:flex;flex-direction:column;min-height:330px}
-.card::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--cx,50%) var(--cy,0),rgba(214,255,63,.16),transparent 60%);opacity:0;transition:opacity .25s}
-.card:hover{border-color:#4b5320}.card:hover::before{opacity:1}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--cx,50%) var(--cy,0),rgba(63,217,255,.16),transparent 60%);opacity:0;transition:opacity .25s}
+.card:hover{border-color:#1f5160}.card:hover::before{opacity:1}
 .card[hidden]{display:none}
 .card svg{width:100%;height:110px;margin-bottom:14px;position:relative}
 .card h3{font-size:30px;margin-bottom:6px;position:relative}
@@ -70,7 +70,7 @@ h2 em{font-style:normal;color:var(--lime)}
 .card .m span{font-size:13.5px;color:var(--mut)}
 .card .go{position:absolute;top:18px;right:18px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:18px;color:var(--mut);transition:.2s}
 .card:hover .go{background:var(--lime);color:#07080A;transform:rotate(45deg)}
-dialog{margin:auto;width:min(680px,92vw);background:#0F1114;color:var(--ink);border:1px solid #3a4016;border-radius:26px;padding:34px;box-shadow:0 30px 120px rgba(214,255,63,.12)}
+dialog{margin:auto;width:min(680px,92vw);background:#0F1114;color:var(--ink);border:1px solid #16414f;border-radius:26px;padding:34px;box-shadow:0 30px 120px rgba(63,217,255,.12)}
 dialog::backdrop{background:rgba(3,4,5,.78);backdrop-filter:blur(6px)}
 dialog h3{font-size:48px;margin:6px 0 4px}
 dialog .big{font:900 72px/1 var(--d);color:var(--lime);margin:18px 0 2px}
@@ -107,10 +107,10 @@ footer{padding:26px 0;text-align:center;color:var(--mut);font-size:14px;position
 <header class="hero" id="top">
   <canvas id="cv" aria-hidden="true"></canvas>
   <div class="w">
-    <span class="pill"><i></i>Seeking a Data Analyst role. Based in Chennai</span>
+    <span class="pill"><i></i>Seeking an operations or data analyst role from Jan 2027. Based in Chennai</span>
     <h1 aria-label="Jaswin B"><span>JASWIN</span> <span>B</span></h1>
     <div class="role" aria-live="off">I build <b id="ty"></b><u></u></div>
-    <p class="sub">Final-year ECE student (CGPA 8.3 / 10). I question the numbers, form my own view and present it clearly to decision-makers.</p>
+    <p class="sub">Final-year ECE student (CGPA 8.35 / 10) and Data Analytics Intern. I validate the data, flag the exceptions and keep an audit trail, so decision-makers can trust the numbers.</p>
     <div class="row"><a class="btn p mag" href="#work">See the work</a><a class="btn mag" href="https://mail.google.com/mail/?view=cm&fs=1&to=jaswinb2104@gmail.com&su=Hello%20Jaswin" target="_blank" rel="noopener">Email me</a></div>
   </div>
   <div class="hint">Move your cursor. The data follows.</div>
@@ -120,16 +120,16 @@ footer{padding:26px 0;text-align:center;color:var(--mut);font-size:14px;position
 
 <section id="stats"><div class="w">
   <div class="stats">
-    <div class="st"><b data-n="86.6" data-s="%" data-d="1">0</b><span>five-year ROI in my cash flow and payback model</span></div>
-    <div class="st"><b data-n="3.12" data-s="M" data-d="2">0</b><span>net savings modelled on $3.6M upfront spend</span></div>
-    <div class="st"><b data-n="3374" data-s="" data-c="1">0</b><span>overstocked SKUs flagged by variance analysis</span></div>
-    <div class="st"><b data-n="86" data-s="">0</b><span>anomalies flagged with Isolation Forest</span></div>
+    <div class="st"><b data-n="34" data-s="%">0</b><span>lower balance forecast error than the baseline (INR 6,301 vs 9,519 MAE)</span></div>
+    <div class="st"><b data-n="5000" data-s="" data-c="1">0</b><span>bank customers in a validated pipeline with an audit trail</span></div>
+    <div class="st"><b data-n="3374" data-s="" data-c="1">0</b><span>overstocked SKUs flagged, plus 269 understocked and 1,241 delayed orders</span></div>
+    <div class="st"><b data-n="86" data-s="%">0</b><span>precision flagging churn, at 79% recall (PR-AUC 0.91)</span></div>
   </div>
 </div></section>
 
 <section id="work"><div class="w">
   <h2>Selected <em>work</em></h2>
-  <p class="lede">Dashboards, variance review, anomaly detection, cash flow modelling and KPI reporting. Tap a card for the details and use the filters to sort by theme or tool.</p>
+  <p class="lede">Validated pipelines, exception reporting, dashboards, anomaly detection and KPI analysis. Tap a card for the details and use the filters to sort by theme or tool.</p>
   <div class="chips" id="chips" role="group" aria-label="Filter by theme or tool"></div>
   <div class="grid" id="grid"></div>
 </div></section>
@@ -137,14 +137,16 @@ footer{padding:26px 0;text-align:center;color:var(--mut);font-size:14px;position
 <section id="about"><div class="w about">
   <div>
     <h2>Who is <em>Jaswin</em></h2>
-    <p>I study Electronics and Communication Engineering at Sri Venkateswara College of Engineering, Anna University (2023 to 2027, CGPA 8.3 / 10).</p>
-    <p>My project work centres on cash flow and payback modelling, variance analysis, anomaly detection and KPI reporting in Excel, Python, SQL and Power BI. I like the whole job: cleaning and validating the data, questioning the numbers, forming my own viewpoint and explaining it to decision-makers.</p>
-    <p>I'm detail-focused and independent, and I have presented to groups of 60+. I'm seeking a Data Analyst role where I can turn data into dashboards and clear recommendations.</p>
+    <p>I'm a final-year B.E. Electronics and Communication Engineering student at Sri Venkateswara College of Engineering, Anna University (2023 to 2027, CGPA 8.35 / 10), and a Data Analytics Intern at Career Solutions since November 2026.</p>
+    <p>My work centres on data validation, exception identification, MIS reporting and audit-ready documentation in Excel, SQL, Power BI and Python, including a banking-domain analytics project. I like the whole job: cleaning and validating the data, tracing root causes, and explaining the result to the people who act on it.</p>
+    <p>I'm detail-oriented, accountable for my own work and keen to build a long-term career in financial services operations. I'm available full time from January 2027, with no academic classes in my final semester.</p>
   </div>
   <div class="sk">
-    <div><b>Analysis and modelling</b><p>Cash flow and payback modelling, ROI and cost analysis, variance and budget-style analysis, anomaly detection, trend and forecast analysis, KPI monitoring.</p></div>
-    <div><b>Tools and technology</b><p>Excel (Pivot Tables, Charts, Slicers), PowerPoint, Python (Pandas), SQL, Power BI, Streamlit, Random Forest, Logistic Regression, Isolation Forest.</p></div>
-    <div><b>Data quality and communication</b><p>Data cleaning and validation, management reporting, report writing, process flowcharts, documentation and filing of project records.</p></div>
+    <div><b>Accuracy and controls</b><p>Data validation, data quality checks, exception identification, root cause analysis, audit trails, process documentation, attention to detail.</p></div>
+    <div><b>Reporting and analysis</b><p>MIS reporting, KPI analysis, dashboarding, data visualisation, data cleaning, forecasting, EDA.</p></div>
+    <div><b>Tools</b><p>Excel, SQL, Power BI, Tableau, Python (Pandas, NumPy), Streamlit, SQLite, Git, MS Office.</p></div>
+    <div><b>Professional skills</b><p>Stakeholder communication, problem solving, ownership of tasks, team collaboration, requirement gathering.</p></div>
+    <div><b>Certifications</b><p>Python for Data Science and Projects on Power BI (Infosys Springboard), IBM SkillsBuild Data Analytics, PostgreSQL: Become a SQL Developer (Simplilearn), Kaggle Python Pandas and Advanced SQL, Introduction to GenAI (Google).</p></div>
   </div>
 </div></section>
 
@@ -152,9 +154,10 @@ footer{padding:26px 0;text-align:center;color:var(--mut);font-size:14px;position
   <h2>The <em>path</em></h2>
   <p class="lede">Scroll and the line fills in.</p>
   <div class="tl" id="tl">
+    <div class="it"><time>Nov 2026 to present</time><h3>Career Solutions: Data Analytics Intern</h3><p>Own an end-to-end customer analytics project (JASWIN BANK) against a defined acceptance checklist covering data validation, feature pipelines, model training, dashboard and final demo. Set up data-quality controls (unique keys, data types, date order, missing and implausible values), documented the cleaning steps and a data dictionary, and built a 4-page dashboard with a human review queue for exceptions.</p></div>
     <div class="it"><time>15 to 31 Dec 2025</time><h3>Klite</h3><p>Studied manufacturing and automation processes for LED lighting products and documented them in a 20-slide report (PowerPoint and Word) covering processes, systems and learnings.</p></div>
     <div class="it"><time>18 Jun to 2 Jul 2025</time><h3>NSIC</h3><p>Hands-on training at the National Small Industries Corporation in embedded systems with AI and IoT.</p></div>
-    <div class="it"><time>Jan 2025 to Jan 2026</time><h3>Independent analytics projects</h3><p>Used variance analysis to flag 3,374 overstocked SKUs, 269 stock shortfalls and 1,241 delayed orders, and found that 1-year contract customers churn 2.5x more.</p></div>
+    <div class="it"><time>Jan 2025 to Jan 2026</time><h3>Independent analytics projects</h3><p>Flagged 3,374 overstocked SKUs, 269 understocked SKUs and 1,241 delayed orders in supply chain data, and found that 1-year contract customers churn 2.5x more.</p></div>
     <div class="it"><time>Final year</time><h3>Gait Analysis Project</h3><p>AI-driven multimodal gait analysis for personalised rehabilitation. A team of 3, where I presented the project review.</p></div>
     <div class="it"><time>Academic</time><h3>Seminars and mind maps</h3><p>Taught seminars to 61 members on three engineering topics, explaining complex ideas in simple steps, and created mind maps and flowcharts in Canva.</p></div>
     <div class="it"><time>2021 to 2023</time><h3>School</h3><p>SSLC 100% and HSC 94% at Prince Matriculation Higher Secondary School.</p></div>
@@ -163,7 +166,7 @@ footer{padding:26px 0;text-align:center;color:var(--mut);font-size:14px;position
 
 <section class="cta" id="contact"><div class="w">
   <h2>Questions about<br>the <em>numbers?</em></h2>
-  <p class="lede" style="margin-inline:auto">Data analyst roles, internships or a reporting task. Based in Chennai. I reply within a day.</p>
+  <p class="lede" style="margin-inline:auto">Operations and data analyst roles, internships or a reporting task. Based in Chennai, available from January 2027. I reply within a day.</p>
   <div class="row">
     <a class="btn p mag" href="https://mail.google.com/mail/?view=cm&fs=1&to=jaswinb2104@gmail.com&su=Hello%20Jaswin" target="_blank" rel="noopener">Email me on Gmail</a>
     <button class="btn mag" id="cp" type="button">Copy jaswinb2104@gmail.com</button>
@@ -182,25 +185,25 @@ footer{padding:26px 0;text-align:center;color:var(--mut);font-size:14px;position
 
 <script>
 const P=[
+{t:"JASWIN BANK Customer Analytics",k:"Python, SQL, scikit-learn, Streamlit, SQLite, 2026",g:["Validation","Anomaly","SQL","Python"],m:"34%",l:"lower balance forecast error than baseline",v:["ring",34],u:["Built a validated pipeline on 5,000 bank customers (about 45K monthly snapshots), rejecting invalid records and logging every score to SQLite to create an audit trail.","Forecast balances with an MAE of INR 6,301 versus an INR 9,519 baseline.","Flagged churn with 86% precision and 79% recall (PR-AUC 0.91).","Deployed a 4-page Streamlit Cloud dashboard with a human review queue for exceptions."]},
+{t:"Smart Retail and Supply Chain Analytics",k:"Python, SQL, Power BI, 2026",g:["Variance","Validation","Power BI","SQL","Python"],m:"3,374",l:"overstocked SKUs flagged",v:["bars"],u:["Analysed $518.16M revenue, 1.19M units, 6 suppliers and 5 warehouses to define sales and inventory KPIs.","Flagged exceptions: 3,374 overstocked SKUs, 269 understocked SKUs and 1,241 delayed orders against $74.58M inventory cost.","Built an inventory-risk classifier (98.2% accuracy) and a demand-forecasting model."]},
+{t:"Energy Consumption Analytics",k:"Python, Machine Learning, IoT, 2026",g:["Anomaly","Python"],m:"86",l:"anomalies flagged",v:["line"],u:["Processed 2,880 sensor readings from 6 appliances over 120 days (4,834 kWh, INR 16,919 cost).","Built a Random Forest forecast (R-squared 0.641) and flagged 86 anomalies with an Isolation Forest detector.","Delivered 5 KPI dashboards."]},
 {t:"5-Year ROI and Cost Optimisation",k:"Excel, 2026",g:["Cash flow","Excel"],m:"86.6%",l:"five-year ROI on $3.6M upfront spend",v:["ring",86.6],u:["Enterprise digital transformation model with a cash flow and payback timeline on $3.6M upfront spend.","$3.12M net savings, 86.6% five-year ROI and 95,050 operational hours recovered.","Compared legacy and post-transformation costs across Dashboard, Pivot and Data sheets."]},
-{t:"Variance Analysis",k:"Independent projects, Jan 2025 to Jan 2026",g:["Variance","Excel","Python"],m:"3,374",l:"overstocked SKUs flagged",v:["bars"],u:["Variance analysis flagged 3,374 overstocked SKUs, 269 stock shortfalls and 1,241 delayed orders.","Found that 1-year contract customers churn 2.5x more than others, giving an independent view of where the data showed risk."]},
-{t:"Energy Consumption Analytics",k:"Python, 2026",g:["Anomaly","Python"],m:"86",l:"anomalies flagged",v:["line"],u:["Forecast energy use on 4,834 kWh of data.","Flagged 86 anomalies with Isolation Forest, mirroring how unusual movements are monitored against expected levels."]},
-{t:"Supply Chain Risk Classifier",k:"Python, 2026",g:["Anomaly","Python"],m:"98.2%",l:"supplier risk classifier accuracy",v:["ring",98.2],u:["Analysed $518.16M revenue across 6 suppliers and 5 warehouses.","Built a supplier risk classifier with 98.2% accuracy."]},
 {t:"Cohort and Churn Retention",k:"Excel, 2026",g:["Cash flow","Excel"],m:"3.0x",l:"LTV:CAC across 1,691 customers",v:["ring",90.4],u:["Tracked 1,691 acquired customers (833 active) with a channel filter and $39.6K MRR.","10.5% monthly MRR churn, 90.4% net revenue retention and 54.5% M3 retention.","$46 CAC and 3.0x LTV:CAC to show where retention was weak."]},
-{t:"Churn and Retention Analysis",k:"SQL, Python, Power BI, Streamlit, 2026",g:["Anomaly","Power BI","SQL","Python"],m:"77.5%",l:"Random Forest accuracy",v:["ring",77.5],u:["Analysed 10K customers ($5.03K average lifetime value) by category and retention strategy.","Random Forest reached 77.5% accuracy and Logistic Regression reached 73.2% recall.","Delivered findings through Power BI and a Streamlit app."]},
+{t:"Churn and Retention Analysis",k:"SQL, Python, Power BI, Streamlit, 2026",g:["Anomaly","Power BI","SQL","Python"],m:"77.5%",l:"Random Forest accuracy",v:["ring",77.5],u:["Analysed 10K customers ($5.03K average lifetime value) by category and retention strategy.","Random Forest reached 77.5% accuracy and Logistic Regression reached 73.2% recall.","Found that 1-year contract customers churn 2.5x more than others.","Delivered findings through Power BI and a Streamlit app."]},
 {t:"Retail Profitability",k:"Power BI and SQL, 2026",g:["Variance","Power BI","SQL"],m:"14.92M",l:"in sales, 1.52M profit, 10% margin",v:["line"],u:["14.92M sales, 1.52M profit, 11K orders, 2.71K AOV and 10% margin.","Monthly trends, MoM growth and profit by customer segment, with a date slicer."]},
 {t:"Superstore Analytics",k:"Power BI, 2026",g:["Variance","Power BI"],m:"2.30M",l:"revenue, 12% margin, 2014 to 2017",v:["bars"],u:["2.30M revenue, 286.40K profit, 12% margin and 38K units.","Year slicer and 6 visuals by segment, category and region."]},
 {t:"Agriculture Dashboard",k:"Excel, 2026",g:["Excel"],m:"5",l:"crop categories compared",v:["bars"],u:["Interactive dashboard comparing value, share and price trends.","Covers cereals, fibre crops, oil seeds, pulses and vegetables, built with pivot-driven charts."]}];
 const $=s=>document.querySelector(s),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function seed(i){let s=i*9301+49297;return()=>(s=(s*9301+49297)%233280)/233280}
 function viz(v,i){const r=seed(i+3);let h='<svg viewBox="0 0 200 110" aria-hidden="true">';
- if(v[0]=="ring"){const c=2*Math.PI*40,o=c*(1-v[1]/100);h+=`<circle cx="100" cy="55" r="40" fill="none" stroke="#22262C" stroke-width="12"/><circle class="rg" cx="100" cy="55" r="40" fill="none" stroke="#D6FF3F" stroke-width="12" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${o}" transform="rotate(-90 100 55)"/><text x="100" y="62" text-anchor="middle" fill="#F2F3EE" font-family="Big Shoulders Display" font-weight="900" font-size="22">${v[1]}%</text>`}
- else if(v[0]=="bars"){for(let j=0;j<9;j++){const a=20+r()*80;h+=`<rect x="${12+j*21}" y="${108-a}" width="14" height="${a}" rx="3" fill="${j==5?'#D6FF3F':'#2d3138'}"/>`}}
+ if(v[0]=="ring"){const c=2*Math.PI*40,o=c*(1-v[1]/100);h+=`<circle cx="100" cy="55" r="40" fill="none" stroke="#22262C" stroke-width="12"/><circle class="rg" cx="100" cy="55" r="40" fill="none" stroke="#3FD9FF" stroke-width="12" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${o}" transform="rotate(-90 100 55)"/><text x="100" y="62" text-anchor="middle" fill="#F2F3EE" font-family="Big Shoulders Display" font-weight="900" font-size="22">${v[1]}%</text>`}
+ else if(v[0]=="bars"){for(let j=0;j<9;j++){const a=20+r()*80;h+=`<rect x="${12+j*21}" y="${108-a}" width="14" height="${a}" rx="3" fill="${j==5?'#3FD9FF':'#2d3138'}"/>`}}
  else{let p="";for(let j=0;j<10;j++)p+=(j?"L":"M")+(10+j*20)+" "+(90-(j*5+r()*34));h+=`<path d="${p}" fill="none" stroke="#8B5CFF" stroke-width="3" stroke-linecap="round"/><path d="${p}L190 108L10 108Z" fill="rgba(139,92,255,.14)"/>`}
  return h+'</svg>'}
 const G=$('#grid');
 G.innerHTML=P.map((p,i)=>`<button class="card" data-i="${i}" data-g="${p.g.join('|')}">${viz(p.v,i)}<span class="go" aria-hidden="true">+</span><h3>${p.t}</h3><small>${p.k}</small><div class="m"><b>${p.m}</b><span>${p.l}</span></div></button>`).join('');
-const tools=["All","Cash flow","Variance","Anomaly","Excel","Power BI","SQL","Python"];
+const tools=["All","Validation","Cash flow","Variance","Anomaly","Excel","Power BI","SQL","Python"];
 $('#chips').innerHTML=tools.map((t,i)=>`<button class="chip" aria-pressed="${!i}" data-f="${t}">${t}</button>`).join('');
 $('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==b));
  G.querySelectorAll('.card').forEach(c=>c.hidden=!(b.dataset.f=="All"||c.dataset.g.split('|').includes(b.dataset.f)))};
@@ -214,10 +217,10 @@ G.addEventListener('pointermove',e=>{const c=e.target.closest('.card');if(!c)ret
  if(!RM)c.style.transform=`rotateX(${((y/b.height)-.5)*-8}deg) rotateY(${((x/b.width)-.5)*8}deg) translateZ(0)`});
 G.addEventListener('pointerout',e=>{const c=e.target.closest('.card');if(c)c.style.transform=''});
 /* marquee */
-const T=["Cash Flow Modelling","Variance Analysis","Anomaly Detection","KPI Monitoring","Dashboard Design","Management Reporting","Excel","Power BI","SQL","Python","Data Validation"];
+const T=["Data Validation","MIS Reporting","Exception Identification","Audit Trails","KPI Analysis","Dashboard Design","Root Cause Analysis","Excel","SQL","Power BI","Python"];
 $('#mq').innerHTML=T.concat(T).map(t=>`<span>${t}</span>`).join('');
 /* typing */
-const R=["dashboards that answer questions","SQL and Python analysis","variance reviews that flag issues","KPI reports for decision-makers"];
+const R=["validated data pipelines","MIS reports and KPI dashboards","exception checks with audit trails","SQL and Python analysis"];
 let ri=0,ci=0,del=0;const ty=$('#ty');
 (function tick(){const w=R[ri];ci+=del?-1:1;ty.textContent=w.slice(0,ci);let t=del?28:55;
  if(!del&&ci==w.length){del=1;t=1400}else if(del&&ci==0){del=0;ri=(ri+1)%R.length;t=350}setTimeout(tick,t)})();
@@ -245,8 +248,8 @@ rs();addEventListener('resize',rs);
 cv.parentElement.addEventListener('pointermove',e=>{const b=cv.getBoundingClientRect();m.x=e.clientX-b.left;m.y=e.clientY-b.top});
 function dr(){x.clearRect(0,0,W,H);
  for(const a of N){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
-  const dx=m.x-a.x,dy=m.y-a.y,d=Math.hypot(dx,dy);if(d<180){a.x+=dx*.012;a.y+=dy*.012;x.strokeStyle=`rgba(214,255,63,${.5*(1-d/180)})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(m.x,m.y);x.stroke()}
-  x.fillStyle=a.b?'#D6FF3F':'#4a4f58';x.fillRect(a.x,a.y,a.b?4:2,a.b?4:2)}
+  const dx=m.x-a.x,dy=m.y-a.y,d=Math.hypot(dx,dy);if(d<180){a.x+=dx*.012;a.y+=dy*.012;x.strokeStyle=`rgba(63,217,255,${.5*(1-d/180)})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(m.x,m.y);x.stroke()}
+  x.fillStyle=a.b?'#3FD9FF':'#4a4f58';x.fillRect(a.x,a.y,a.b?4:2,a.b?4:2)}
  for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){const d=Math.hypot(N[i].x-N[j].x,N[i].y-N[j].y);if(d<90){x.strokeStyle=`rgba(139,92,255,${.28*(1-d/90)})`;x.beginPath();x.moveTo(N[i].x,N[i].y);x.lineTo(N[j].x,N[j].y);x.stroke()}}
  if(!RM)requestAnimationFrame(dr)}
 dr();
