@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jaswin B | Data Validation, MIS Reporting, SQL, Excel and Power BI</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2718%27%20fill%3D%27%232A1450%27/%3E%3Cg%20fill%3D%27none%27%20stroke-width%3D%277%27%20transform%3D%27rotate%28-90%2032%2032%29%27%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2724%27%20pathLength%3D%27100%27%20stroke%3D%27%23FFC857%27%20stroke-dasharray%3D%2740%2060%27/%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2724%27%20pathLength%3D%27100%27%20stroke%3D%27%23FF6FAE%27%20stroke-dasharray%3D%2730%2070%27%20stroke-dashoffset%3D%27-42%27/%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2724%27%20pathLength%3D%27100%27%20stroke%3D%27%239D6BFF%27%20stroke-dasharray%3D%2724%2076%27%20stroke-dashoffset%3D%27-74%27/%3E%3C/g%3E%3Ctext%20x%3D%2732%27%20y%3D%2740%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-weight%3D%27900%27%20font-size%3D%2721%27%20fill%3D%27%23FBF7FF%27%3EJB%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Portfolio of Jaswin B: validated data pipelines, dashboards and KPI analysis in Excel, SQL, Power BI and Python.">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07080A;--card:#0F1114;--ink:#F2F3EE;--mut:#8A9098;--line:#22262C;--c:#3FD9FF;--d:'Big Shoulders Display',Impact,sans-serif}
+:root{--bg:#1B0B33;--card:#2A1450;--ink:#FBF7FF;--mut:#C3B1E1;--line:#4A2D7A;--c:#FFC857;--d:'Bricolage Grotesque','Segoe UI',sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Manrope,'Segoe UI',sans-serif;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 'DM Sans','Segoe UI',sans-serif;overflow-x:hidden}
 .w{max-width:1160px;margin:auto;padding:0 24px}
 h1,h2,h3{font-family:var(--d);text-transform:uppercase;line-height:.95}
-nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:9;display:flex;padding:6px;border:1px solid var(--line);border-radius:99px;background:#0F1114dd}
+nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:9;display:flex;padding:6px;border:1px solid var(--line);border-radius:99px;background:#2A1450cc}
 nav a{color:var(--mut);text-decoration:none;font-weight:700;font-size:14px;padding:6px 12px}nav a:hover{color:var(--c)}
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;background:radial-gradient(700px circle at 75% 45%,#8b5cff30,transparent 70%)}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;background:radial-gradient(700px circle at 75% 45%,#ff6fae38,transparent 70%)}
 .hero .w{width:100%;padding-top:90px;padding-bottom:50px}
 h1{font-size:clamp(84px,17vw,230px);font-weight:900;margin:18px 0}h1 span{color:var(--c)}
 .pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:6px 16px;font-size:14px;color:var(--mut)}
@@ -32,16 +33,30 @@ section{padding:90px 0}h2{font-size:clamp(48px,7vw,96px);margin-bottom:28px}
 .card svg{width:100%;height:110px;margin-bottom:14px}.card h3{font-size:29px;margin-bottom:6px}
 .card small,.card .m span{color:var(--mut);font-size:13.5px}.card .m{margin-top:auto;padding-top:14px}
 .card .m b{display:block;font:900 36px var(--d);color:var(--c)}.go{position:absolute;top:14px;right:18px;color:var(--mut);font-size:24px}
-dialog{margin:auto;width:min(660px,92vw);max-height:90vh;background:var(--card);color:var(--ink);border:1px solid #16414f;border-radius:24px;padding:30px}
-dialog::backdrop{background:#030405cc}dialog h3{font-size:42px;margin:6px 0}
+dialog{margin:auto;width:min(660px,92vw);max-height:90vh;background:var(--card);color:var(--ink);border:1px solid #FFC857;border-radius:24px;padding:30px}
+dialog::backdrop{background:#12061fcc}dialog h3{font-size:42px;margin:6px 0}
 #db{font:900 64px var(--d);color:var(--c)}dialog ul{margin:14px 0 20px 18px}
 .about{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.about p{margin-bottom:16px}
 .sk{display:grid;gap:12px}.sk p{color:var(--mut);font-size:15px}
 .it{border-left:2px solid var(--c);padding:0 0 30px 24px}.it time{color:var(--c);font-weight:700;font-size:14px}.it h3{font-size:30px}.it p{color:var(--mut);max-width:44em}
 footer{text-align:center;color:var(--mut);padding:26px;font-size:14px}
 @media(max-width:560px){nav a{padding:6px 8px;font-size:13px}}
-</style></head><body>
-<nav><a href="#top">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#path">Path</a><a href="#contact">Contact</a></nav>
+</style><style>
+body{background:linear-gradient(180deg,#1B0B33,#2B1055 35%,#1B0B33 70%,#3A1250);background-attachment:scroll}
+nav{align-items:center;backdrop-filter:blur(14px)}#lg{display:flex;padding:0 6px 0 2px}
+h1,h2,h3{text-transform:none;letter-spacing:-.025em;line-height:1}h1{font-weight:800;font-size:clamp(72px,13vw,180px)}
+h1 span{background:linear-gradient(120deg,#FFC857,#FF6FAE 60%,#9D6BFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{text-transform:none}
+.hero{background:radial-gradient(520px circle at 76% 45%,#9d6bff55,transparent 70%),radial-gradient(500px circle at 5% 90%,#ff6fae30,transparent 70%)}
+.st,.sk div,.card{background:linear-gradient(155deg,#ffffff17,#ffffff08);border-color:#ffffff22;border-radius:26px}
+.st:nth-child(4n+2) b,.card:nth-child(3n+2) .m b{color:#FF6FAE}.st:nth-child(4n+3) b,.card:nth-child(3n) .m b{color:#7BE8C4}
+.card:hover{box-shadow:0 22px 50px #0006}
+.btn,.chip{transition:transform .15s}.btn:hover,.chip:hover{transform:translateY(-2px)}
+.btn.p,.chip[aria-pressed=true]{background:linear-gradient(120deg,#FFC857,#FF8FA3);border-color:transparent;color:#1B0B33}
+.chip{font-family:inherit}.it{border-color:#FF6FAE}
+</style>
+</head><body>
+<nav><a id="lg" href="#top" aria-label="Jaswin B, home"><svg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 64 64'><rect width='64' height='64' rx='18' fill='#2A1450'/><g fill='none' stroke-width='7' transform='rotate(-90 32 32)'><circle cx='32' cy='32' r='24' pathLength='100' stroke='#FFC857' stroke-dasharray='40 60'/><circle cx='32' cy='32' r='24' pathLength='100' stroke='#FF6FAE' stroke-dasharray='30 70' stroke-dashoffset='-42'/><circle cx='32' cy='32' r='24' pathLength='100' stroke='#9D6BFF' stroke-dasharray='24 76' stroke-dashoffset='-74'/></g><text x='32' y='40' text-anchor='middle' font-family='Arial' font-weight='900' font-size='21' fill='#FBF7FF'>JB</text></svg></a><a href="#top">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#path">Path</a><a href="#contact">Contact</a></nav>
 <header class="hero" id="top"><div class="w">
 <span class="pill">Seeking an operations or data analyst role from Jan 2027. Based in Chennai</span>
 <h1>Jaswin <span>B</span></h1>
@@ -89,9 +104,9 @@ q("5-Year ROI and Cost Optimisation","Excel","Cash flow|Excel","86.6%","five-yea
 q("Superstore Analytics","Power BI","Variance|Power BI","2.30M","revenue, 12% margin",["bars"],["286.40K profit and 38K units.","Year slicer and 6 visuals."]),
 q("Agriculture Dashboard","Excel","Excel","5","crop categories compared",["bars"],["Value, share and price trends using pivot charts."])];
 function viz(v){let h='<svg viewBox="0 0 200 110">';
- if(v[0]=="ring")h+=`<circle cx="100" cy="55" r="40" fill="none" stroke="#22262C" stroke-width="12"/><circle cx="100" cy="55" r="40" fill="none" stroke="#3FD9FF" stroke-width="12" pathLength="100" stroke-dasharray="${v[1]} 100" transform="rotate(-90 100 55)"/>`;
- else if(v[0]=="bars")[40,65,50,80,60,98,72,55,85].forEach((a,j)=>h+=`<rect x="${12+j*21}" y="${108-a}" width="14" height="${a}" rx="3" fill="${j==5?'#3FD9FF':'#2d3138'}"/>`);
- else h+='<path d="M10 85L40 70L70 78L100 48L130 56L160 30L190 18" fill="none" stroke="#8B5CFF" stroke-width="4"/>';
+ if(v[0]=="ring")h+=`<circle cx="100" cy="55" r="40" fill="none" stroke="#4A2D7A" stroke-width="12"/><circle cx="100" cy="55" r="40" fill="none" stroke="#FFC857" stroke-width="12" pathLength="100" stroke-dasharray="${v[1]} 100" transform="rotate(-90 100 55)"/>`;
+ else if(v[0]=="bars")[40,65,50,80,60,98,72,55,85].forEach((a,j)=>h+=`<rect x="${12+j*21}" y="${108-a}" width="14" height="${a}" rx="3" fill="${j==5?'#FFC857':'#5B3A92'}"/>`);
+ else h+='<path d="M10 85L40 70L70 78L100 48L130 56L160 30L190 18" fill="none" stroke="#FF6FAE" stroke-width="4"/>';
  return h+'</svg>'}
 G.innerHTML=P.map((p,i)=>`<button class="card" data-i="${i}" data-g="${p.g.join('|')}">${viz(p.v)}<span class="go">+</span><h3>${p.t}</h3><small>${p.k}</small><div class="m"><b>${p.m}</b><span>${p.l}</span></div></button>`).join('');
 $('#chips').innerHTML=["All","Validation","Cash flow","Variance","Anomaly","Excel","Power BI","SQL","Python"].map((t,i)=>`<button class="chip" aria-pressed="${!i}">${t}</button>`).join('');
@@ -133,25 +148,25 @@ function scene3d(){
  R.setPixelRatio(Math.min(devicePixelRatio,2));box.prepend(R.domElement);
  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,100);cam.position.z=11;
  sc.add(new THREE.AmbientLight(0xffffff,.45));
- [[0xffffff,1,4,6,6],[0x8B5CFF,1.6,-7,-2,3],[0x3FD9FF,1.2,6,-4,2]].forEach(a=>{const l=new THREE.PointLight(a[0],a[1]);l.position.set(a[2],a[3],a[4]);sc.add(l)});
+ [[0xffffff,1,4,6,6],[0x9D6BFF,1.6,-7,-2,3],[0xFFC857,1.2,6,-4,2]].forEach(a=>{const l=new THREE.PointLight(a[0],a[1]);l.position.set(a[2],a[3],a[4]);sc.add(l)});
  const mat=c=>new THREE.MeshStandardMaterial({color:c,roughness:.22,metalness:.35});
  const add=(g,c,p)=>{const m=new THREE.Mesh(g,mat(c));p.add(m);return m};
  const all=new THREE.Group();sc.add(all);
  /* glossy donut chart: segment sizes are real project counts */
  const donut=new THREE.Group();all.add(donut);let a=0;
- [[51,0x3FD9FF],[42,0x8B5CFF],[33,0xff5d6c],[24,0xe8eaf0]].forEach(([n,c])=>{const arc=n/150*Math.PI*2;
+ [[51,0xFFC857],[42,0x9D6BFF],[33,0xFF6FAE],[24,0xe8eaf0]].forEach(([n,c])=>{const arc=n/150*Math.PI*2;
   add(new THREE.TorusGeometry(2,.68,40,90,arc-.06),c,donut).rotation.z=a;a+=arc});
  donut.rotation.x=-.45;
  /* floating bar charts, rupee coins and data cubes */
  const float=[];
  const put=(o,x,y,z)=>{o.position.set(x,y,z);all.add(o);float.push([o,y,float.length]);return o};
- const bars=()=>{const g=new THREE.Group();[.5,.9,1.3].forEach((h,i)=>add(new THREE.BoxGeometry(.28,h,.28),i==2?0x3FD9FF:0x4a5160,g).position.set(i*.38-.38,h/2-.6,0));return g};
+ const bars=()=>{const g=new THREE.Group();[.5,.9,1.3].forEach((h,i)=>add(new THREE.BoxGeometry(.28,h,.28),i==2?0xFFC857:0x4a5160,g).position.set(i*.38-.38,h/2-.6,0));return g};
  put(bars(),-3,1.9,.5);put(bars(),3.1,-1.7,.8);
  const cv=document.createElement('canvas');cv.width=cv.height=128;const x=cv.getContext('2d');
  x.fillStyle='#e9b949';x.fillRect(0,0,128,128);x.fillStyle='#4a3300';x.font='bold 84px Arial';x.textAlign='center';x.textBaseline='middle';x.fillText('₹',64,68);
  const face=new THREE.MeshStandardMaterial({map:new THREE.CanvasTexture(cv),roughness:.3,metalness:.4});
  [[3,1.8,0],[-3.1,-1.5,1]].forEach(p=>{const c=new THREE.Mesh(new THREE.CylinderGeometry(.55,.55,.14,40),[mat(0xc99a2e),face,face]);c.rotation.x=Math.PI/2;put(c,...p)});
- [[0,3,-1,0x8B5CFF],[1.3,-2.8,0,0x3FD9FF],[-1.7,-2.6,-1,0xff5d6c],[-1.6,2.8,0,0x3FD9FF]].forEach(([X,Y,Z,c])=>put(add(new THREE.BoxGeometry(.34,.34,.34),c,all),X,Y,Z));
+ [[0,3,-1,0x9D6BFF],[1.3,-2.8,0,0xFFC857],[-1.7,-2.6,-1,0xFF6FAE],[-1.6,2.8,0,0xFFC857]].forEach(([X,Y,Z,c])=>put(add(new THREE.BoxGeometry(.34,.34,.34),c,all),X,Y,Z));
  let tx=0,ty=0,drag=null,spin=0;
  addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5)*.5;ty=(e.clientY/innerHeight-.5)*.35;if(drag!==null){spin+=(e.clientX-drag)*.01;drag=e.clientX}});
  box.onpointerdown=e=>drag=e.clientX;addEventListener('pointerup',()=>drag=null);addEventListener('pointercancel',()=>drag=null);
@@ -168,7 +183,7 @@ function scene3d(){
 </script>
 <style>
 #pb{position:fixed;right:18px;bottom:18px;z-index:8;cursor:pointer}
-#pr{position:fixed;inset:0;z-index:30;background:radial-gradient(800px circle at 75% 40%,#8b5cff40,#07080A 70%);display:flex;flex-direction:column;justify-content:center;padding:6vh 8vw;overflow:auto}
+#pr{position:fixed;inset:0;z-index:30;background:radial-gradient(800px circle at 75% 40%,#ff6fae40,#1B0B33 70%);display:flex;flex-direction:column;justify-content:center;padding:6vh 8vw;overflow:auto}
 #pr[hidden]{display:none}#pr h2{font-size:clamp(46px,8vw,120px);margin-bottom:14px}
 #pr .big{font:900 clamp(64px,13vw,190px)/1 var(--d);color:var(--c)}
 #pr ul{margin:20px 0 0 22px;font-size:clamp(17px,2vw,26px);max-width:48em}
